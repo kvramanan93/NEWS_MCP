@@ -1,0 +1,2 @@
+# NEWS_MCP
+AI News MCP
